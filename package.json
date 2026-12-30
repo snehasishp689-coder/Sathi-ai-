@@ -1,0 +1,25 @@
+{
+  "name": "sathi-ai-assistant",
+  "version": "1.0.0",
+  "description": "Sathi AI - Personal Assistant",
+  "main": "index.js",
+  "scripts": {
+    "build": "mkdir -p www && if [ -f index.html ]; then cp index.html www/index.html; fi",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "ai",
+    "bengali",
+    "assistant",
+    "apk"
+  ],
+  "author":
+  "Sathi AI",
+  "license":
+  "MIT",
+  "dependencies": {
+    "@capacitor/android": "^5.7.0",
+    "@capacitor/core": "^5.7.0",
+    "@capacitor/cli": "^5.7.0"
+  }
+}
